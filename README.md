@@ -27,3 +27,13 @@
 - 完整第三方许可证与 GPLv3 FFmpeg 构建来源说明见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
 - 全部文件校验见 [SHA256SUMS-oss.txt](./SHA256SUMS-oss.txt)。
 - 统一下载中心：[https://linxibuyanwu-droid.github.io/](https://linxibuyanwu-droid.github.io/)
+
+## 致谢上游项目
+
+感谢以下开源项目与创作者（完整许可证见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)）：
+
+- [FFmpeg](https://ffmpeg.org/) / [gyan.dev](https://www.gyan.dev/ffmpeg/builds/)（GPLv3，实况照片视频/音频导出与探测）
+- [BouncyCastle.Cryptography](https://www.bouncycastle.org/)（MIT）、[microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)（MIT）
+- [opencv/opencv_zoo](https://github.com/opencv/opencv_zoo)（PP-HumanSeg，Apache-2.0）
+- [OpenShot/openshot-qt](https://github.com/OpenShot/openshot-qt/tree/develop/src/colors)（freshLUTs，CC0）、[t0saki/lumix-original-looks](https://github.com/t0saki/lumix-original-looks)（MIT）
+- [WonderLantern/wonder-lantern-z30](https://github.com/WonderLantern/wonder-lantern-z30)（Z30 功能包与扩展生态协同参考；MIT / MIT-NC / Community License）
