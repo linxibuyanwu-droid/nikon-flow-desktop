@@ -9,10 +9,10 @@
 | **Nikon Flow 灵活色彩（Windows V5）** | RAW / `.NP3` 显影工作台与跨端色彩桥服务端（Electron + C++，可同机通过 UDP `49271` 被本端自动发现） | `nikon-flow-flexible-color` |
 
 ## 当前版本
-- **版本**：`v5.3.56`
-- **下载包**：`NikonFlow-Portable-v5.3.56-win-x64-oss.zip`（`201379790` B）
-- **ZIP SHA-256**：`84447c0d41951a46f36c81fcf4ba6efb11207048a069af7c53cbbcffc91db292`
-- **使用方式**：解压后双击 `启动 Nikon Flow.cmd` 或 `NikonFlow-v5.3.56.exe`（需要 Windows 10/11 x64 + .NET Framework 4.x）
+- **版本**：`v5.3.57`
+- **下载包**：`NikonFlow-Portable-v5.3.57-win-x64-oss.zip`（`201391472` B）
+- **ZIP SHA-256**：`85e04e550e7a225fa483c3833f723f567dd7e23244c2435f877308fad9ede9ad`
+- **使用方式**：解压后双击 `启动 Nikon Flow.cmd` 或 `NikonFlow-v5.3.57.exe`（需要 Windows 10/11 x64 + .NET Framework 4.x）
 
 ## 主要特性
 - 直连尼康 Z 系列 PTP/IP（AP / STA）、实时取景、触摸对焦、直方图、自定义参数磁贴布局与倒计时/间隔拍照

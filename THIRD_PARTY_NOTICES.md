@@ -1,6 +1,6 @@
-# Third-Party Notices and Licenses (Nikon Flow Desktop v5.3.56)
+# Third-Party Notices and Licenses (Nikon Flow Desktop v5.3.57)
 
-This open-distribution companion package (`NikonFlow-Portable-v5.3.56-win-x64-oss.zip`) excludes proprietary camera SDKs, `.NP3`/`.NCP` presets, firmware patches, private keys, source code, and third-party pose reference archives (`assets/poses.zip` is **NOT** included; users may import authorized pose bundles locally).
+This open-distribution companion package (`NikonFlow-Portable-v5.3.57-win-x64-oss.zip`) excludes proprietary camera SDKs, `.NP3`/`.NCP` presets, firmware patches, private keys, source code, and third-party pose reference archives (`assets/poses.zip` is **NOT** included; users may import authorized pose bundles locally).
 
 ## 1. FFmpeg & ffprobe (GPLv3)
 - **Bundled files**: `tools/ffmpeg/ffmpeg.exe`, `tools/ffmpeg/ffprobe.exe`, `tools/ffmpeg/LICENSE` (`ffplay.exe` is excluded)
